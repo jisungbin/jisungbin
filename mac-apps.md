@@ -2,9 +2,6 @@
 
 - [ChatGPT](https://openai.com/chatgpt/download/)
 - [Chrome](https://www.google.co.kr/chrome)
-- [Claude](https://claude.ai/download)
-- [Claude Code](https://code.claude.com/docs/en/quickstart)
-- [ColorSlurp](https://apps.apple.com/kr/app/colorslurp/id1287239339)
 - [Discord](https://discord.com/download)
 - [Figma](https://www.figma.com/downloads/)
 - [Firefox](https://www.mozilla.org/ko/firefox/new/)
@@ -20,7 +17,6 @@
 - [Notion](https://www.notion.com/download)
 - [Plain Text Editor](https://apps.apple.com/kr/app/plain-text-editor/id1572202501)
 - [Rectangle](https://rectangleapp.com/)
-- [RTK](https://github.com/rtk-ai/rtk)
 - [Stats](https://mac-stats.com/)
 - [Switcher](https://github.com/tkgka/Switcher)
 - [TinyStopwatch](https://apps.apple.com/kr/app/tinystopwatch/id1447754003) (발표 연습할 때 도움 많이 됨)
