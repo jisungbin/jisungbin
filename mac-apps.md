@@ -40,6 +40,8 @@
 brew analytics off
 
 defaults write com.apple.Finder AppleShowAllFiles YES
+defaults write -g NSAllowContinuousSpellChecking -bool false
+defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
 killall Finder
 
 git config --global user.name "jisungbin"
