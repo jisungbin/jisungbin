@@ -42,6 +42,7 @@ brew analytics off
 defaults write com.apple.Finder AppleShowAllFiles YES
 defaults write -g NSAllowContinuousSpellChecking -bool false
 defaults write -g NSAutomaticSpellingCorrectionEnabled -bool false
+defaults write com.apple.finder FXPreferredViewStyle -string Nlsv
 killall Finder
 
 git config --global user.name "jisungbin"
